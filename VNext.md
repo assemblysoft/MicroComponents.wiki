@@ -18,6 +18,9 @@ Load assemblies via reflection during startup, from shared class libraries or dy
 * https://www.strathweb.com/2018/04/generic-and-dynamically-generated-controllers-in-asp-net-core-mvc/
 
 
+***
+
+
 ### Use a JavaScript layer to orchestrate components
 Enable orchestration layer to stitch components at runtime
 #### Potential Advantages
@@ -33,5 +36,25 @@ Load ASP.NET Core View, JavaScript then takes over, components light up as confi
 
 #### References
 * https://awesome-swirles-33a9a7.netlify.app/admin/compiler
+
+
+***
+
+
+### Create a Blazor App shell where components are treated as isolated modules
+Consistent module development story, cross-communication via the shell
+#### Potential Advantages
+C# all the way (almost)
+Compose all the modules in a consistent manner
+
+#### Potential Disadvantages
+Investment, commitment in Blazor
+
+#### TL;DR
+Load Blazor Shell, load components on demand (lazyload)
+
+#### References
+https://www.youtube.com/watch?v=OSSa6AarMQ4
+
 
 
